@@ -7,7 +7,7 @@ generator client {
 
 datasource db {
   provider = "sqlite"
-  url      = env("DATABASE_URL")
+  url      = "DATABASE_URL="postgres://04015e1dcebce530409f3c7f187528e236e667c5098fcd9dcb6f910d736ef5ad:sk_n3m2OYbkyklpmEYF_m5ok@db.prisma.io:5432/postgres?sslmode=require""
 }
 
 model User {
