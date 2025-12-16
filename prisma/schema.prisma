@@ -1,13 +1,11 @@
 // This is your Prisma schema file,
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-generator client {
-  provider = "prisma-client-js"
-}
-
 datasource db {
   provider = "postgresql"
-  url      ="postgres://04015e1dcebce530409f3c7f187528e236e667c5098fcd9dcb6f910d736ef5ad:sk_n3m2OYbkyklpmEYF_m5ok@db.prisma.io:5432/postgres?sslmode=require"
+  url      = env("DATABASE_URL")
+}
+generator client {
+  provider = "prisma-client-js"
 }
 
 model User {
